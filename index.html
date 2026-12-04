@@ -1,51 +1,72 @@
-<!DOCTYPE html>
-<html><head>
-<title>PS4 Exploit Host by GamerHack</title>
-<link rel="stylesheet" href="style.css">
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="theme-color" content="#10051f">
+  <meta name="description" content="CHIFIX PRO GAME - صيانة احترافية لأجهزة الألعاب وإصلاح اللوحات الإلكترونية وBGA.">
+  <title>CHIFIX PRO GAME | Console Repair</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700;800;900&family=Orbitron:wght@600;700;800;900&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
 </head>
 <body>
-<script>
-var histlength=history.length;history.go(-histlength 2);
-</script>
-<h1 id=msgs>PS4 Exploit Host by GamerHack</h1>
-<hr>
-<br>
-<div id=menu>
-<h1 style="font-size: 18px;color: yellow;">Select Your Firmware</h1>
-<button class="btn btn-multi" onmouseover="msgs.innerHTML='PS4 GoldHEN Host for 5.05 and 7.00 to 14.02 FW - (Auto Exploit Selection)'" onmouseout="msgs.innerHTML='PS4 Exploit Host by GamerHack'" onclick="location.replace('g2all/index.html')"> GoldHEN Multi FW </button>
-<button class="btn" onmouseover="msgs.innerHTML='PS4 5.05 FW Host v2.5'" onmouseout="msgs.innerHTML='PS4 Exploit Host by GamerHack'" onclick="location.replace('505/index.html')"> 5.05 FW v2.5 </button>
-<a href="672goldhen/index.html"><button class="btn" onmouseover="msgs.innerHTML='PS4 6.72 FW GoldHEN Host'" onmouseout="msgs.innerHTML='PS4 Exploit Host by GamerHack'"> 6.72 FW GoldHEN </button></a>
-<a href="672/index.html"><button class="btn" onmouseover="msgs.innerHTML='PS4 6.72 FW Host v3.0'" onmouseout="msgs.innerHTML='PS4 Exploit Host by GamerHack'"> 6.72 FW v3.0 </button></a>
-<br>
-<a href="900goldhen/index.html"><button class="btn" onmouseover="msgs.innerHTML='PS4 9.00 FW GoldHEN Host - (FontFaceSet Webkit)'" onmouseout="msgs.innerHTML='PS4 Exploit Host by GamerHack'"> 9.00 FW GoldHEN </button></a>
-<a href="900v3/index.html"><button class="btn" onmouseover="msgs.innerHTML='PS4 9.00 FW Host v3.0 - (FontFaceSet Webkit)'" onmouseout="msgs.innerHTML='PS4 Exploit Host by GamerHack'"> 9.00 FW v3.0 </button></a>
-<br>
-<button class="btn" onmouseover="msgs.innerHTML='Restore a Host to User&#8217;s Guide without using DNS'" onmouseout="msgs.innerHTML='PS4 Exploit Host by GamerHack'" onclick="location.replace('restore/index.html')"> Restore Host </button>
-<br>
-<button class="btn btn-onln" onmouseover="msgs.innerHTML='If you like my work you can support me with a donation.'" onmouseout="msgs.innerHTML='PS4 Exploit Host by GamerHack'" onclick="donations()" style="margin-top: 137px;margin-bottom: 77px;width: 468px;"> For Donations (Only in Cryptocurrencies) </button>
-<h1 style="margin-top: 78px;">Designed by:<a href="https://twitter.com/GamerHack93" style="color: #f31414;margin-left: 10px;margin-right: 10px;">@GamerHack93</a>A special thanks to all the devs on the scene.</h1>
-</div>
-<div id=crypto>
-<h1 style="font-size: 18px;color: yellow;">Donate with Bitcoin (BTC):</h1>
-<img src="btc.jpg" width="150" height="150">
-<br>
-<h1 style="font-size: 18px;">bc1q6cnsykmvem6zgw8wag3ygee0jkhtxj6rkp2nrm</h1>
-<br>
-<h1 style="font-size: 18px;color: yellow;">Donate with Ethereum (ETH):</h1>
-<img src="eth.jpg" width="150" height="150">
-<h1 style="font-size: 18px;">0x7Ae1825ddE196925dB8B7832F436cA0eAeaF932c</h1>
-<button class="btn" onclick="load_menu()"> Return </button>
-</div>
-<script>
-function donations(){
-document.getElementById("crypto").style.display = "block";
-document.getElementById("menu").style.display = "none";
-}
+  <div class="ambient ambient-a"></div><div class="ambient ambient-b"></div>
+  <header class="topbar">
+    <a class="brand-mini" href="#home"><img src="assets/chifix-logo.webp" alt="CHIFIX PRO GAME logo"><span>CHIFIX <b>PRO GAME</b></span></a>
+    <button class="menu-toggle" aria-label="فتح القائمة">☰</button>
+    <nav id="nav">
+      <a href="#home">الرئيسية</a><a href="#services">خدماتنا</a><a href="#gallery">أعمالنا</a><a href="#contact">اتصل بنا</a>
+    </nav>
+    <a class="nav-cta" href="#contact">احجز إصلاحك <span>↗</span></a>
+  </header>
 
-function load_menu(){
-document.getElementById("menu").style.display = "block";
-document.getElementById("crypto").style.display = "none";
-}
-</script>
+  <main>
+    <section class="hero" id="home">
+      <div class="hero-lines"></div>
+      <div class="hero-copy">
+        <div class="eyebrow"><i></i> PROFESSIONAL CONSOLE REPAIR</div>
+        <h1>عالم الألعاب<br><span>بخبرة الصيانة</span></h1>
+        <p>تشخيص دقيق، إصلاح احترافي، واهتمام بأدق تفاصيل أجهزتك.</p>
+        <div class="hero-actions"><a class="primary-btn" href="#services">اكتشف خدماتنا <b>←</b></a><a class="ghost-btn" href="#devices">اكتشف الأجهزة</a></div>
+  
+      </div>
+      <div class="hero-visual">
+        <div class="orbit orbit-one"></div><div class="orbit orbit-two"></div>
+        <div class="logo-aura"></div>
+        <img class="hero-logo" src="assets/chifix-logo.webp" alt="شعار CHIFIX PRO GAME">
+        <div class="floating-chip chip-top">BGA REWORK</div><div class="floating-chip chip-bottom">LEVEL UP YOUR CONSOLE</div>
+        <div class="image-slot"><span>YOUR FEATURE IMAGE</span><small>نضع صورتك هنا عند إرسالها</small></div>
+      </div>
+      <div class="scroll-cue">SCROLL TO EXPLORE <span>↓</span></div>
+    </section>
+
+
+
+    <section class="services section-wrap" id="services">
+      <div class="section-heading"><div><span class="section-kicker">WHAT WE DO</span><h2>خدمات <em>احترافية</em></h2></div><p>معدات دقيقة وخبرة تقنية لإنجاز الإصلاح بعناية.</p></div>
+      <div class="service-grid">
+        <article><span class="service-icon">⌁</span><span class="service-no">01</span><h3>HDMI & PORT REPAIR</h3><p>تغيير منافذ HDMI وUSB ومعالجة مشاكل الصورة والاتصال.</p></article>
+        <article><span class="service-icon">▦</span><span class="service-no">02</span><h3>BGA REWORK</h3><p>أعمال BGA ومعالجة أعطال المعالجات والدوائر الإلكترونية.</p></article>
+        <article><span class="service-icon">⌘</span><span class="service-no">03</span><h3>DIAGNOSIS & REPAIR</h3><p>تشخيص أعطال الطاقة والتشغيل واللوحات الإلكترونية.</p></article>
+        <article><span class="service-icon">◈</span><span class="service-no">04</span><h3>MAINTENANCE</h3><p>تنظيف وصيانة دورية وتحسين التبريد وحالة الجهاز.</p></article>
+      </div>
+    </section>
+
+    <section class="gallery section-wrap" id="gallery">
+      <div class="gallery-panel">
+        <div><span class="section-kicker">WORKSHOP SHOWCASE</span><h2>الدقة تبدأ<br><em>من التفاصيل</em></h2><p>هذا المكان مخصص لصورتك القادمة: صورة من المحل أو جهاز أثناء التصليح أو عمل تحت الميكروسكوب.</p><a href="#contact" class="primary-btn">تواصل معنا <b>←</b></a></div>
+        <div class="gallery-photo"><img src="assets/workshop-detail.webp" alt="عمل دقيق على لوحة إلكترونية داخل ورشة CHIFIX PRO GAME"><span class="photo-caption">PRECISION IN EVERY DETAIL</span></div>
+      </div>
+    </section>
+
+    <section class="contact section-wrap" id="contact">
+      <div><span class="section-kicker">GET IN TOUCH</span><h2>جهازك يستحق<br><em>العناية الصحيحة</em></h2><p>تواصل معنا للاستفسار أو طلب تشخيص لجهازك.</p></div>
+      <div class="contact-card"><div class="contact-row"><span>PHONE / WHATSAPP</span><strong>0671 67 65 44</strong></div><div class="contact-row"><span>LOCATION</span><strong>عين البيضاء - أم البواقي، الجزائر</strong></div><a class="primary-btn" href="https://wa.me/213671676544" target="_blank" rel="noopener">راسلنا عبر WhatsApp <b>↗</b></a></div>
+    </section>
+  </main>
+  <footer><img src="assets/chifix-logo.webp" alt=""><span>CHIFIX PRO GAME</span><small>PROFESSIONAL CONSOLE REPAIR & ELECTRONIC SERVICES</small><a href="#home">↑ العودة للأعلى</a></footer>
+  <script src="script.js"></script>
 </body>
-</html>
+</html></html>
